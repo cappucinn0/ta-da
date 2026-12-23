@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ta-da! • Melody Maker</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav><strong><svg viewBox="0 0 40 36" width="40" stroke="currentColor" stroke-linecap="round" stroke-width="4.6"><path d="M3 15v7m8-14v20m8-25v30m8-23v16m8-12v7"/></svg>Ta-da!</strong><button id="library" data-i="books">Song library</button><button id="help" data-i="help">How to play</button></nav></header>
+<main>
+<section class="intro"><div><h1>Melody Maker</h1><p>Click or drag on the grid to draw a melody, then find your song.</p></div>
+<button id="example" data-i="dice">Try an example</button></section>
+<article>
+<div class="tools">
+<button id="play" title="Play (Space)" data-i="play"></button><button id="loop" title="Loop" aria-pressed="true" data-i="loop"></button>
+<div class="tempo"><button id="minus" aria-label="Slower">−</button><input id="bpm" aria-label="Tempo" type="number" min="40" max="240" value="120"> BPM<button id="plus" aria-label="Faster">+</button></div>
+<span class="divider"></span>
+<label data-i="piano"><select id="instrument" aria-label="Instrument"><option>Piano</option><option>Guitar</option><option>Synth</option><option>Marimba</option></select></label>
+<label data-i="note"><select id="duration" aria-label="Note duration"><option value="1">1/8</option><option value=".5">1/16</option><option value="2">1/4</option><option value="4">1/2</option></select></label>
+<label data-i="bars"><select id="length" aria-label="Composition length"><option value="32">4 bars</option><option value="8">1 bar</option><option value="16">2 bars</option><option value="64">8 bars</option><option value="128">16 bars</option></select></label>
+<div class="history"><button data-i="undo" id="undo" title="Undo"></button><button data-i="redo" id="redo" title="Redo"></button><span class="divider"></span><button id="clear" data-i="trash">Clear</button></div>
+</div>
+<div id="scroll"><div id="board"></div></div>
+<footer><label data-i="octave"><select id="octave" aria-label="Octave"><option value="4">Octave 4</option><option value="2">Octave 2</option><option value="3">Octave 3</option><option value="5">Octave 5</option><option value="6">Octave 6</option></select></label>
+<span data-i="keyboard">Play with keys <kbd>A</kbd> – <kbd>K</kbd></span>
+<button id="find" data-i="search">Find My Song</button></footer>
+</article>
+<section id="results" aria-live="polite"></section>
+</main><dialog><button id="close" aria-label="Close">×</button><div id="modal"></div></dialog>
+<script type="module" src="app.js"></script></body></html>
